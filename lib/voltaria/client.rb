@@ -31,6 +31,11 @@ module Voltaria
       @accounts ||= Voltaria::Accounts::Client.new(client: @raw_client)
     end
 
+    # @return [Voltaria::BankConnections::Client]
+    def bank_connections
+      @bank_connections ||= Voltaria::BankConnections::Client.new(client: @raw_client)
+    end
+
     # @return [Voltaria::Collections::Client]
     def collections
       @collections ||= Voltaria::Collections::Client.new(client: @raw_client)
@@ -84,6 +89,11 @@ module Voltaria
     # @return [Voltaria::Drawdowns::Client]
     def drawdowns
       @drawdowns ||= Voltaria::Drawdowns::Client.new(client: @raw_client)
+    end
+
+    # @return [Voltaria::OnboardingLinks::Client]
+    def onboarding_links
+      @onboarding_links ||= Voltaria::OnboardingLinks::Client.new(client: @raw_client)
     end
   end
 end

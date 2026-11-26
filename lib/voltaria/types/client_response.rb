@@ -14,6 +14,8 @@ module Voltaria
       field :status, -> { Voltaria::Types::ClientStatusEnum }, optional: false, nullable: false
       field :limits, -> { Internal::Types::Array[Voltaria::Types::ClientLimitResponse] }, optional: true, nullable: false
       field :data, -> { Internal::Types::Hash[String, Object] }, optional: true, nullable: false
+      field :has_client_portal, -> { Internal::Types::Boolean }, optional: true, nullable: false
+      field :onboarding_links_count, -> { Integer }, optional: true, nullable: false
     end
   end
 end

@@ -11,6 +11,7 @@ module Voltaria
       CLIENT_LIMIT_UPDATED = "client.limit.updated"
       PARTNER_LIMIT_UPDATED = "partner.limit.updated"
       BANK_CONNECTION_UPDATED = "bank_connection.updated"
+      BANK_INSIGHTS_UPDATED = "bank_insights.updated"
     end
   end
 end
